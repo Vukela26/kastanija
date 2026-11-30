@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kozmetički Salon Kastanija · Ruma | Glavna 148/3</title>
+<meta name="description" content="Kozmetički salon Kastanija u Rumi, Glavna 148/3 (u pasažu). Nega lica, gel lak, trepavice, pedikir i solarijum. Ocena 4.9 na Google Maps. Pozovite 022 433 871." />
+<link rel="canonical" href="./" />
+<meta name="theme-color" content="#f8f4ee" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Kozmetički Salon Kastanija · Ruma" />
+<meta property="og:description" content="Nega lica, gel lak, trepavice, pedikir i solarijum. Glavna 148/3, u pasažu, Ruma. Pozovite 022 433 871." />
+<meta property="og:image" content="assets/hero-sm.webp" />
+<meta property="og:locale" content="sr_RS" />
+<link rel="icon" type="image/png" href="assets/mark.png" />
+<link rel="preload" as="image" href="assets/hero.webp" imagesrcset="assets/hero-sm.webp 1200w, assets/hero.webp 2400w" imagesizes="100vw" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.css" />
+<style>
+  :root {
+    /* Brand tokens (iz logotipa: kesten + puder roze) */
+    --bg: oklch(0.975 0.008 75);
+    --bg-2: oklch(0.945 0.018 30);
+    --bg-rose: oklch(0.93 0.025 12);
+    --card: oklch(0.99 0.004 75);
+    --ink: oklch(0.24 0.014 55);
+    --ink-soft: oklch(0.38 0.02 55);
+    --ink-mute: oklch(0.5 0.02 60);
+    --chestnut: oklch(0.42 0.06 45);
+    --chestnut-dark: oklch(0.32 0.05 45);
+    --rose: oklch(0.52 0.1 12);         /* tekst — kontrast ≥ 4.5:1 na --bg */
+    --rose-soft: oklch(0.72 0.08 12);   /* dekor */
+    --rose-light: oklch(0.86 0.06 14);  /* na tamnoj podlozi */
+    --dark: oklch(0.22 0.014 50);
+    --on-dark: oklch(0.96 0.006 80);
+    --line: oklch(0.42 0.06 45 / .16);
+    --pad: clamp(20px, 5vw, 64px);
+    --maxw: 1280px;
+    --ease-out: cubic-bezier(.16, 1, .3, 1);
+    --header-h: 76px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Outfit', system-ui, sans-serif; font-weight: 300; font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  a { color: var(--chestnut); text-decoration: none; }
+  img, iframe, svg { max-width: 100%; }
+  ::selection { background: var(--chestnut); color: var(--bg); }
+  :focus-visible { outline: 2px solid var(--rose); outline-offset: 3px; border-radius: 2px; }
+  h1, h2, h3 { font-family: 'Italiana', serif; font-weight: 400; margin: 0; }
+  p { text-wrap: pretty; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--chestnut); color: var(--bg); padding: 12px 18px; }
+  .skip:focus { top: 12px; }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding-left: var(--pad); padding-right: var(--pad); }
+  .eyebrow { display: inline-flex; align-items: center; font-size: 12px; font-weight: 400; letter-spacing: .32em; text-transform: uppercase; color: var(--rose); }
+  .h2 { font-size: clamp(38px, 6.4vw, 84px); line-height: 1.02; letter-spacing: .005em; color: var(--ink); text-wrap: balance; }
+  .h2 em { font-style: normal; color: var(--rose); }
+  .mask { display: block; overflow: hidden; padding-bottom: .06em; }
+  .mask > span { display: inline-block; will-change: transform; }
+
+  /* buttons */
+  .btn { position: relative; overflow: hidden; isolation: isolate; min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 15px 28px; font: 400 13px/1 'Outfit', sans-serif; letter-spacing: .16em; text-transform: uppercase; white-space: nowrap; border-radius: 999px; cursor: pointer; transition: color .3s ease, border-color .3s ease, transform .3s var(--ease-out), box-shadow .3s ease; }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+  .btn::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; transform: translateY(101%); transition: transform .45s var(--ease-out); }
+  .btn:hover::after { transform: none; }
+  .btn:active { transform: scale(.97); }
+  .btn-primary { background: var(--chestnut); color: var(--bg); }
+  .btn-primary::after { background: var(--chestnut-dark); }
+  .btn-primary:hover { color: var(--bg); box-shadow: 0 16px 34px -12px oklch(0.42 0.06 45 / .55); }
+  .btn-ghost { border: 1px solid oklch(0.42 0.06 45 / .38); color: var(--ink); }
+  .btn-ghost::after { background: var(--bg-rose); }
+  .btn-ghost:hover { border-color: var(--rose); color: var(--chestnut-dark); }
+  .btn-light { background: var(--on-dark); color: var(--dark); }
+  .btn-light::after { background: var(--rose-light); }
+
+  /* header */
+  header.site { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: background .4s ease, border-color .4s ease, transform .5s var(--ease-out); border-bottom: 1px solid transparent; }
+  header.site.scrolled { background: oklch(0.975 0.008 75 / .86); backdrop-filter: blur(16px) saturate(1.2); -webkit-backdrop-filter: blur(16px) saturate(1.2); border-bottom-color: var(--line); }
+  header.site.hidden { transform: translateY(-100%); }
+  .bar { height: var(--header-h); display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+  .logo { display: flex; align-items: center; }
+  .logo img { height: clamp(34px, 6vw, 42px); width: auto; display: block; }
+  nav.desk { display: flex; align-items: center; gap: clamp(18px, 2.2vw, 34px); }
+  nav.desk a:not(.btn) { position: relative; font-size: 13px; font-weight: 400; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); padding: 10px 0; white-space: nowrap; }
+  nav.desk a:not(.btn)::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 1px; background: var(--rose); transform: scaleX(0); transform-origin: right; transition: transform .45s var(--ease-out); }
+  nav.desk a:not(.btn):hover::after, nav.desk a.active::after { transform: scaleX(1); transform-origin: left; }
+  nav.desk a:not(.btn):hover, nav.desk a.active { color: var(--chestnut-dark); }
+  nav.desk .btn { min-height: 44px; padding: 12px 22px; }
+  .mob { display: none; align-items: center; gap: 10px; }
+  .mob .btn { min-height: 44px; padding: 12px 18px; font-size: 12px; }
+  #burger { position: relative; width: 48px; height: 48px; border-radius: 50%; background: transparent; border: 1px solid oklch(0.42 0.06 45 / .3); cursor: pointer; }
+  #burger i { position: absolute; left: 15px; right: 15px; height: 1.5px; background: var(--ink); transition: transform .4s var(--ease-out), top .4s var(--ease-out); }
+  #burger i:nth-child(1) { top: 19px; } #burger i:nth-child(2) { top: 27px; }
+  #burger[aria-expanded="true"] i:nth-child(1) { top: 23px; transform: rotate(45deg); }
+  #burger[aria-expanded="true"] i:nth-child(2) { top: 23px; transform: rotate(-45deg); }
+  #menu { position: fixed; inset: 0; z-index: 45; background: var(--bg); padding: calc(var(--header-h) + 24px) var(--pad) 32px; display: flex; flex-direction: column; justify-content: space-between; visibility: hidden; clip-path: inset(0 0 100% 0); }
+  #menu nav { display: flex; flex-direction: column; }
+  #menu nav a { display: flex; align-items: baseline; gap: 14px; padding: 12px 0; min-height: 48px; font-family: 'Italiana', serif; font-size: clamp(34px, 9vw, 52px); line-height: 1.1; color: var(--ink); border-bottom: 1px solid var(--line); }
+  #menu nav a small { font-family: 'Outfit', sans-serif; font-size: 12px; letter-spacing: .2em; color: var(--rose); }
+  #menu .menu-foot { display: grid; gap: 12px; }
+  #menu .menu-foot p { margin: 0 0 8px; font-size: 14px; color: var(--ink-mute); }
+  @media (max-width: 1119px) { nav.desk { display: none; } .mob { display: flex; } }
+
+  /* hero */
+  .hero { position: relative; min-height: 100svh; display: flex; flex-direction: column; padding-top: var(--header-h); overflow: hidden; }
+  .hero-bg { position: absolute; inset: 0; overflow: hidden; background: var(--bg-2); }
+  .hero-bg img { position: absolute; inset: -6% 0 0 0; width: 100%; height: 106%; object-fit: cover; object-position: 68% center; will-change: transform; }
+  .hero-bg::after { content: ""; position: absolute; inset: 0; background:
+      linear-gradient(180deg, oklch(0.975 0.008 75 / .7) 0, oklch(0.975 0.008 75 / 0) 16%),
+      linear-gradient(0deg, oklch(0.975 0.008 75 / .92) 0, oklch(0.975 0.008 75 / 0) 24%),
+      linear-gradient(90deg, oklch(0.975 0.008 75 / .97) 0, oklch(0.975 0.008 75 / .9) 30%, oklch(0.975 0.008 75 / .45) 50%, oklch(0.975 0.008 75 / 0) 68%); }
+  .hero-grid { position: relative; flex: 1; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: clamp(32px, 5vw, 88px); align-items: center; padding-top: clamp(28px, 5vw, 64px); padding-bottom: clamp(36px, 5vw, 64px); }
+  .hero-copy { display: flex; flex-direction: column; align-items: flex-start; }
+  .status { display: inline-flex; align-items: center; gap: 10px; min-height: 36px; margin-top: 22px; padding: 6px 16px 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: oklch(0.99 0.004 75 / .6); backdrop-filter: blur(8px); font-size: 13px; color: var(--ink-soft); }
+  .status i { width: 8px; height: 8px; border-radius: 50%; background: var(--ink-mute); flex: none; }
+  .status.open i { background: oklch(0.62 0.13 150); animation: kPulse 2.2s infinite; }
+  .status.closed i { background: var(--rose-soft); }
+  h1.title { margin: clamp(18px, 3vw, 32px) 0 0 -.04em; font-size: clamp(60px, 10.4vw, 158px); line-height: .86; letter-spacing: .01em; color: var(--ink); white-space: nowrap; }
+  h1.title .mask { padding-bottom: .05em; }
+  .char { display: inline-block; will-change: transform; }
+  .lede { margin: clamp(20px, 3vw, 32px) 0 0; max-width: 22ch; font-family: 'Italiana', serif; font-size: clamp(28px, 3.3vw, 46px); line-height: 1.16; color: oklch(0.32 0.03 45); }
+  .lede em { font-style: normal; color: var(--rose); }
+  .hero-text { margin: 18px 0 0; max-width: 44ch; font-size: 17px; line-height: 1.7; color: var(--ink-soft); }
+  .hero-cta { margin-top: clamp(26px, 3.4vw, 38px); display: flex; flex-wrap: wrap; gap: 12px; width: 100%; max-width: 520px; }
+  .hero-cta .btn { flex: 1 1 200px; min-height: 56px; }
+  .trust { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; color: var(--ink-soft); font-size: 14px; }
+  .trust .stars { display: inline-flex; gap: 3px; color: var(--rose); }
+  .trust .stars svg { width: 15px; height: 15px; }
+  .trust b { font-weight: 400; font-size: 22px; line-height: 1; color: var(--chestnut); }
+  .trust a { color: var(--ink-soft); border-bottom: 1px solid var(--line); }
+  .trust a:hover { color: var(--chestnut); border-bottom-color: var(--chestnut); }
+
+  .hero-visual { position: relative; align-self: stretch; min-height: 320px; }
+  .seal { position: absolute; right: 0; top: 10%; width: 128px; height: 128px; border-radius: 50%; background: var(--bg); box-shadow: 0 20px 40px -20px oklch(0.32 0.05 45 / .35); display: grid; place-items: center; }
+  .seal svg.ring { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .seal svg.ring text { font: 400 12.5px 'Outfit', sans-serif; letter-spacing: .24em; text-transform: uppercase; fill: var(--chestnut); }
+  .seal .c { width: 22px; height: 22px; color: var(--rose); }
+  .float-card { position: absolute; left: 4%; bottom: 14%; display: flex; align-items: center; gap: 12px; padding: 14px 18px 14px 14px; border-radius: 16px; background: oklch(0.99 0.004 75 / .88); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 24px 50px -24px oklch(0.32 0.05 45 / .45); }
+  .float-card i { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--bg-rose); color: var(--chestnut); flex: none; }
+  .float-card i svg { width: 18px; height: 18px; }
+  .float-card span { display: flex; flex-direction: column; font-size: 14px; line-height: 1.35; color: var(--ink); }
+  .float-card small { font-size: 12px; color: var(--ink-mute); }
+
+  .hero > .wrap { width: 100%; }
+  .hero-info { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: clamp(18px, 2.4vw, 28px); padding: 0 24px; border: 1px solid var(--line); border-radius: 16px; background: oklch(0.99 0.004 75 / .82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 20px 50px -30px oklch(0.32 0.05 45 / .35); }
+  .hero-info > * { display: flex; align-items: center; gap: 14px; min-height: 44px; padding: 18px 20px 20px 0; font-size: 15px; color: var(--ink); }
+  .hero-info > * + * { padding-left: 20px; border-left: 1px solid var(--line); }
+  .hero-info svg { width: 20px; height: 20px; color: var(--rose); flex: none; }
+  .hero-info small { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-mute); }
+  .hero-info a { color: var(--ink); }
+  .hero-info a:hover { color: var(--chestnut); }
+  @media (max-width: 960px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-bg { top: auto; height: 52%; }
+    .hero-bg img { inset: 0; height: 100%; object-position: 82% 75%; }
+    .hero-bg::after { background: linear-gradient(180deg, oklch(0.975 0.008 75) 0, oklch(0.975 0.008 75 / 0) 30%), linear-gradient(0deg, oklch(0.975 0.008 75 / .95) 0, oklch(0.975 0.008 75 / 0) 30%); }
+    .hero-visual { min-height: 40svh; margin-top: 8px; }
+    .seal { right: 4px; top: 12%; width: 104px; height: 104px; }
+    .float-card { display: none; }
+    .hero-info { grid-template-columns: 1fr; }
+    .hero-info > * + * { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
+    .hero-info > * { padding: 14px 0; }
+  }
+  @media (max-width: 480px) { .seal { width: 92px; height: 92px; } }
+
+  /* marquee band */
+  .band { position: relative; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--bg-rose); overflow: hidden; padding: 18px 0; }
+  .band-track { display: flex; width: max-content; will-change: transform; }
+  .band-track span { display: flex; align-items: center; gap: 34px; padding-right: 34px; font-family: 'Italiana', serif; font-size: clamp(20px, 2.6vw, 34px); letter-spacing: .08em; color: var(--chestnut-dark); white-space: nowrap; }
+  .band-track svg { width: 18px; height: 18px; color: var(--rose); }
+
+  section { scroll-margin-top: var(--header-h); }
+  .sec { padding-top: clamp(80px, 12vw, 160px); padding-bottom: clamp(80px, 12vw, 160px); }
+  .sec-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 24px 40px; margin-bottom: clamp(40px, 6vw, 80px); }
+  .sec-head .h2 { margin-top: 20px; }
+  .sec-head > p { margin: 0; max-width: 34ch; font-size: 16px; line-height: 1.7; color: var(--ink-soft); }
+
+  /* about */
+  .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: clamp(36px, 7vw, 120px); }
+  .about-lead { margin: 0; font-family: 'Italiana', serif; font-size: clamp(28px, 3.6vw, 50px); line-height: 1.22; color: var(--ink); }
+  .about-lead .w { opacity: .14; }
+  .about-body { margin: clamp(28px, 4vw, 44px) 0 0; max-width: 56ch; font-size: 17px; line-height: 1.8; color: var(--ink-soft); }
+  .stats { margin-top: clamp(36px, 5vw, 56px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+  .stat { padding: 24px 20px 0 0; display: flex; flex-direction: column; gap: 6px; }
+  .stat + .stat { padding-left: 20px; border-left: 1px solid var(--line); }
+  .stat b { font-family: 'Italiana', serif; font-weight: 400; font-size: clamp(40px, 5vw, 64px); line-height: 1; color: var(--chestnut); }
+  .stat > span { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-mute); }
+  @media (max-width: 860px) { .about { grid-template-columns: 1fr; } }
+  @media (max-width: 460px) { .stats { grid-template-columns: 1fr 1fr; } .stat:nth-child(3) { grid-column: 1 / -1; border-left: 0; padding-left: 0; border-top: 1px solid var(--line); margin-top: 20px; } }
+
+  /* services — hover list (port 21st.dev "Services with Animated Hover Modal") */
+  #usluge { background: var(--bg-2); position: relative; }
+  .svc-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid oklch(0.42 0.06 45 / .28); }
+  .svc { position: relative; border-bottom: 1px solid oklch(0.42 0.06 45 / .28); }
+  .svc-row { display: grid; grid-template-columns: 64px minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; gap: 20px; padding: clamp(22px, 3.2vw, 40px) 0; transition: opacity .35s ease; }
+  .svc .num { font-size: 13px; letter-spacing: .2em; color: var(--rose); }
+  .svc h3 { font-size: clamp(32px, 5vw, 68px); line-height: 1; color: var(--ink); transition: transform .5s var(--ease-out), color .3s ease; }
+  .svc p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--ink-soft); max-width: 36ch; transition: transform .5s var(--ease-out); }
+  @media (hover: hover) and (pointer: fine) {
+    .svc-list:hover .svc-row { opacity: .4; }
+    .svc-list .svc-row:hover { opacity: 1; }
+    .svc-row:hover h3 { transform: translateX(14px); color: var(--chestnut-dark); }
+    .svc-row:hover p { transform: translateX(14px); }
+  }
+  @media (max-width: 760px) {
+    .svc-row { grid-template-columns: 40px minmax(0, 1fr); row-gap: 8px; }
+    .svc p { grid-column: 2; }
+  }
+  .svc-modal { position: fixed; left: 0; top: 0; z-index: 30; width: 340px; height: 300px; pointer-events: none; overflow: hidden; border-radius: 14px; transform: translate(-50%, -50%) scale(0); box-shadow: 0 40px 80px -30px oklch(0.32 0.05 45 / .45); }
+  .svc-slides { position: absolute; inset: 0; transition: top .55s cubic-bezier(.76, 0, .24, 1); top: 0; }
+  .svc-slide { position: relative; height: 300px; display: flex; flex-direction: column; justify-content: flex-end; padding: 26px; color: var(--on-dark); overflow: hidden; }
+  .svc-slide img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .svc-slide::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(0deg, oklch(0.2 0.02 45 / .78), oklch(0.2 0.02 45 / 0) 60%); }
+  .svc-slide > div { position: relative; z-index: 2; }
+  .svc-slide > div { display: flex; flex-direction: column; gap: 10px; }
+  .svc-slide b { font-family: 'Italiana', serif; font-weight: 400; font-size: 44px; line-height: 1; }
+  .svc-slide span { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; opacity: .85; }
+  @media (hover: none), (pointer: coarse) { .svc-modal { display: none; } }
+  .svc-foot { margin-top: clamp(32px, 5vw, 56px); display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
+  .svc-foot p { margin: 0; font-size: 15px; color: var(--ink-soft); }
+
+  /* gallery — bento mozaik (spreman za prave fotografije) */
+  .bento { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: clamp(140px, 15vw, 230px); gap: clamp(10px, 1.4vw, 18px); }
+  .tile { position: relative; overflow: hidden; border-radius: 14px; background: var(--bg-rose); margin: 0; }
+  .tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease-out); }
+  .tile:hover img { transform: scale(1.05); }
+  .tile figcaption { position: absolute; left: 14px; bottom: 14px; z-index: 1; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; padding: 8px 13px; white-space: nowrap; border-radius: 999px; background: oklch(0.99 0.004 75 / .82); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: var(--ink); }
+  .g-a { grid-column: span 2; grid-row: span 2; }
+  .g-b, .g-c, .g-d, .g-e { grid-row: span 2; }
+  .g-f { grid-column: span 2; }
+  .g-f img { object-position: 70% center; }
+  .g-ig { grid-column: span 2; display: flex; flex-direction: column; justify-content: space-between; padding: clamp(20px, 2.4vw, 30px); background: var(--chestnut); color: var(--on-dark); }
+  .g-ig span { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; opacity: .8; }
+  .g-ig b { font-family: 'Italiana', serif; font-weight: 400; font-size: clamp(26px, 2.6vw, 38px); line-height: 1.1; }
+  .g-ig a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: var(--on-dark); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; border-bottom: 1px solid oklch(0.96 0.006 80 / .35); align-self: flex-start; }
+  .g-ig a:hover { border-bottom-color: var(--on-dark); }
+  .g-ig a svg { width: 18px; height: 18px; }
+  @media (max-width: 860px) { .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: clamp(120px, 34vw, 220px); } .g-a, .g-f, .g-ig { grid-column: span 2; } }
+
+  /* reviews — testimonials marquee (port 21st.dev "Testimonials Marquee") */
+  #recenzije { background: var(--dark); color: var(--on-dark); overflow: hidden; }
+  #recenzije .eyebrow { color: var(--rose-light); }
+  #recenzije .h2 { color: var(--on-dark); }
+  .rev-head { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 80px); align-items: end; }
+  .score { display: flex; align-items: center; gap: 22px; }
+  .score b { font-family: 'Italiana', serif; font-weight: 400; font-size: clamp(84px, 13vw, 170px); line-height: .85; color: var(--rose-light); }
+  .score-meta { display: flex; flex-direction: column; gap: 10px; }
+  .stars { display: inline-flex; gap: 4px; color: var(--rose-light); }
+  .stars svg { width: 18px; height: 18px; }
+  .score-meta span { font-size: 14px; color: oklch(0.8 0.01 80); }
+  .score-meta a { align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; color: var(--rose-light); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; border-bottom: 1px solid oklch(0.86 0.06 14 / .4); }
+  .score-meta a:hover { border-bottom-color: var(--rose-light); }
+  @media (max-width: 860px) { .rev-head { grid-template-columns: 1fr; } }
+  .marquee { position: relative; margin-top: clamp(48px, 7vw, 88px); -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+  .marquee-track { display: flex; width: max-content; padding: 4px 0; }
+  .quote { width: min(440px, 82vw); flex: none; margin: 0 clamp(14px, 2vw, 24px) 0 0 !important; border: 1px solid oklch(0.96 0.006 80 / .14); border-radius: 16px; padding: clamp(26px, 3vw, 36px); display: flex; flex-direction: column; gap: 20px; background: oklch(0.96 0.006 80 / .03); transition: border-color .35s ease, background .35s ease; }
+  .quote:hover { border-color: oklch(0.86 0.06 14 / .45); background: oklch(0.96 0.006 80 / .06); }
+  .quote blockquote { margin: 0; font-size: 16px; line-height: 1.75; color: oklch(0.93 0.006 80); }
+  .quote cite { margin-top: auto; display: flex; align-items: center; gap: 12px; font-style: normal; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: oklch(0.78 0.02 80); }
+  .quote cite i { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: oklch(0.86 0.06 14 / .14); color: var(--rose-light); font-family: 'Italiana', serif; font-style: normal; font-size: 16px; letter-spacing: 0; }
+
+  /* FAQ — ghost accordion (port 21st.dev "Ghost Accordion") */
+  .faq { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: clamp(36px, 7vw, 120px); }
+  .faq-head p { margin: 24px 0 0; max-width: 34ch; color: var(--ink-soft); }
+  .acc-item { border-bottom: 1px solid var(--line); }
+  .acc-item:first-child { border-top: 1px solid var(--line); }
+  .acc-trigger { width: 100%; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; background: none; border: 0; cursor: pointer; text-align: left; font: 400 clamp(20px, 2.2vw, 26px)/1.25 'Italiana', serif; color: var(--ink); }
+  .acc-trigger .n { font: 400 12px 'Outfit', sans-serif; letter-spacing: .16em; color: var(--rose); width: 28px; flex: none; }
+  .acc-trigger .t { flex: 1; transition: color .3s ease; }
+  .acc-trigger:hover .t { color: var(--chestnut); }
+  .plus { position: relative; width: 36px; height: 36px; flex: none; border-radius: 50%; border: 1px solid oklch(0.42 0.06 45 / .28); transition: transform .45s var(--ease-out), background .3s ease; }
+  .plus::before, .plus::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.5px; background: var(--chestnut); transform: translate(-50%, -50%); }
+  .plus::after { transform: translate(-50%, -50%) rotate(90deg); }
+  .acc-trigger[aria-expanded="true"] .plus { transform: rotate(45deg); background: var(--bg-rose); }
+  .acc-panel { overflow: hidden; height: 0; }
+  .acc-panel > div { padding: 0 56px 26px 48px; font-size: 16px; line-height: 1.75; color: var(--ink-soft); }
+  .acc-panel a { border-bottom: 1px solid currentColor; }
+  @media (max-width: 860px) { .faq { grid-template-columns: 1fr; } .acc-panel > div { padding-right: 0; } }
+
+  /* contact */
+  #kontakt { background: var(--bg-2); }
+  .contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 80px); }
+  .col { display: flex; flex-direction: column; gap: clamp(28px, 4vw, 40px); }
+  .field { display: flex; flex-direction: column; gap: 8px; }
+  .field > .lbl { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-mute); }
+  .addr { font-style: normal; font-size: clamp(20px, 2.4vw, 26px); line-height: 1.45; color: var(--ink); }
+  .tel { align-self: flex-start; font-family: 'Italiana', serif; font-size: clamp(36px, 5vw, 56px); line-height: 1.1; color: var(--chestnut); background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .5s var(--ease-out); }
+  .tel:hover { background-size: 100% 1px; }
+  .hours { display: flex; flex-direction: column; max-width: 420px; }
+  .hours div { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 14px; margin: 0 -14px; border-bottom: 1px solid var(--line); font-size: 16px; border-radius: 6px; }
+  .hours span:first-child { color: var(--ink); }
+  .hours span:last-child { color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .hours div.today { background: var(--card); border-bottom-color: transparent; box-shadow: 0 1px 0 var(--line); }
+  .hours div.today span:first-child::after { content: " · danas"; color: var(--rose); font-size: 13px; }
+  .map { position: relative; min-height: 420px; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--bg-rose); }
+  .map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: grayscale(.6) sepia(.12) contrast(1.02); }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+  .cta-row .btn { flex: 1 1 180px; }
+  @media (max-width: 860px) { .contact { grid-template-columns: 1fr; } .map { min-height: 340px; } }
+
+  /* closing CTA + footer */
+  .closer { background: var(--dark); color: var(--on-dark); text-align: center; }
+  .closer .wrap { padding-top: clamp(90px, 13vw, 180px); padding-bottom: clamp(60px, 8vw, 100px); display: flex; flex-direction: column; align-items: center; gap: clamp(24px, 3vw, 36px); }
+  .closer .eyebrow { color: var(--rose-light); }
+  .closer h2 { font-size: clamp(48px, 10vw, 150px); line-height: .95; }
+  .closer h2 em { font-style: normal; color: var(--rose-light); }
+  .closer .cta-row { justify-content: center; max-width: 560px; width: 100%; }
+  .closer .btn-ghost { color: var(--on-dark); border-color: oklch(0.96 0.006 80 / .3); }
+  .closer .btn-ghost::after { background: oklch(0.96 0.006 80 / .1); }
+  .closer .btn-ghost:hover { color: var(--on-dark); border-color: var(--rose-light); }
+  footer.site { background: var(--dark); color: oklch(0.8 0.01 80); border-top: 1px solid oklch(0.96 0.006 80 / .1); }
+  footer.site .wrap { padding-top: 40px; padding-bottom: 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; font-size: 14px; }
+  .social { display: flex; gap: 10px; flex-wrap: wrap; }
+  .social a { min-height: 44px; display: inline-flex; align-items: center; gap: 8px; padding: 0 18px; border-radius: 999px; border: 1px solid oklch(0.96 0.006 80 / .2); color: var(--on-dark); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; transition: border-color .3s, background .3s; }
+  .social a svg { width: 16px; height: 16px; }
+  .social a:hover { border-color: var(--rose-light); background: oklch(0.96 0.006 80 / .06); }
+
+  /* reveal fallback (bez GSAP-a sve je vidljivo) */
+  @keyframes kPulse { 0% { box-shadow: 0 0 0 0 oklch(0.62 0.13 150 / .5); } 70% { box-shadow: 0 0 0 9px oklch(0.62 0.13 150 / 0); } 100% { box-shadow: 0 0 0 0 oklch(0.62 0.13 150 / 0); } }
+  @keyframes kCue { 0% { top: -40%; } 100% { top: 100%; } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+    .about-lead .w { opacity: 1; }
+    .marquee { -webkit-mask-image: none; mask-image: none; }
+    .marquee-track { width: auto; flex-wrap: wrap; }
+    .marquee-track [aria-hidden="true"] { display: none; }
+    }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"Kozmetički Salon Kastanija","image":["assets/logo-footer.png"],"address":{"@type":"PostalAddress","streetAddress":"Glavna 148/3 (u pasažu)","addressLocality":"Ruma","addressCountry":"RS"},"telephone":"+381 22 433871","priceRange":"$$","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"44"},"sameAs":["https://www.instagram.com/castanianatalija/","https://www.facebook.com/castania.natalija/"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"19:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"15:00"}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+
+<!-- SVG ikone (Lucide stil) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18M6 6l12 12M18 6 6 18" opacity=".0"/><path d="M12 2c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10 5.4-.6 9.4-4.6 10-10z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+</svg>
+
+<header class="site" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#pocetna" aria-label="Kastanija, kozmetički salon: početna">
+      <img src="assets/logo-header.png" alt="Kastanija, kozmetički salon" width="420" height="100" />
+    </a>
+    <nav class="desk" aria-label="Glavna navigacija">
+      <a href="#o-nama">O nama</a>
+      <a href="#usluge">Usluge</a>
+      <a href="#galerija">Galerija</a>
+      <a href="#recenzije">Recenzije</a>
+      <a href="#pitanja">Pitanja</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn btn-primary" href="tel:+38122433871"><svg aria-hidden="true"><use href="#i-phone"/></svg>022 433 871</a>
+    </nav>
+    <div class="mob">
+      <a class="btn btn-primary" href="tel:+38122433871" aria-label="Pozovite salon: 022 433 871"><svg aria-hidden="true"><use href="#i-phone"/></svg>Pozovite</a>
+      <button id="burger" type="button" aria-label="Otvori meni" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<div id="menu" aria-hidden="true">
+  <nav aria-label="Mobilna navigacija">
+    <a href="#o-nama"><small>01</small>O nama</a>
+    <a href="#usluge"><small>02</small>Usluge</a>
+    <a href="#galerija"><small>03</small>Galerija</a>
+    <a href="#recenzije"><small>04</small>Recenzije</a>
+    <a href="#pitanja"><small>05</small>Pitanja</a>
+    <a href="#kontakt"><small>06</small>Kontakt</a>
+  </nav>
+  <div class="menu-foot">
+    <p>Glavna 148/3, u pasažu · Ruma</p>
+    <a class="btn btn-primary" href="tel:+38122433871"><svg aria-hidden="true"><use href="#i-phone"/></svg>Pozovite 022 433 871</a>
+    <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Kozmeti%C4%8Dki+Salon+Kastanija+Glavna+148+Ruma" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Pronađite nas</a>
+  </div>
+</div>
+
+<main id="pocetna">
+
+  <!-- HERO: editorial raspored (po uzoru na 21st.dev "Editorial Collage Hero") -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true">
+      <img id="heroImg" src="assets/hero.webp" srcset="assets/hero-sm.webp 1200w, assets/hero.webp 2400w" sizes="100vw" alt="" width="2400" height="1357" fetchpriority="high" />
+    </div>
+    <div class="wrap hero-grid" id="sadrzaj">
+      <div class="hero-copy">
+        <span class="eyebrow h-fade">Kozmetički salon · Ruma</span>
+        <span class="status h-fade" id="status" role="status"><i></i><span>Glavna 148/3, u pasažu</span></span>
+        <h1 class="title" id="hero-title"><span class="mask"><span class="split">KASTANIJA</span></span></h1>
+        <p class="lede h-fade">Nega lica, nokti i trepavice<br /> u <em>centru Rume</em>.</p>
+        <p class="hero-text h-fade">Profesionalna nega u mirnom prostoru pasaža, sklonjenom od gradske buke.</p>
+        <div class="hero-cta h-fade">
+          <a class="btn btn-primary" href="tel:+38122433871"><svg aria-hidden="true"><use href="#i-phone"/></svg>Zakažite termin</a>
+          <a class="btn btn-ghost" href="#usluge">Pogledajte usluge</a>
+        </div>
+        <div class="trust h-fade">
+          <b>4.9</b>
+          <span class="stars" role="img" aria-label="5 od 5 zvezdica"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+          <a href="#recenzije">44 recenzije na Google-u</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="seal" id="seal">
+          <svg class="ring" viewBox="0 0 200 200"><defs><path id="sealPath" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs><text><textPath href="#sealPath">Kastanija · nega · nokti · trepavice ·</textPath></text></svg>
+          <svg class="c"><use href="#i-spark"/></svg>
+        </div>
+        <div class="float-card" id="floatCard"><i><svg><use href="#i-pin"/></svg></i><span>Glavna 148/3<small>u pasažu, centar Rume</small></span></div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="hero-info h-fade">
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Kozmeti%C4%8Dki+Salon+Kastanija+Glavna+148+Ruma" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg><span><small>Adresa</small>Glavna 148/3, Ruma</span></a>
+        <a href="tel:+38122433871"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><small>Telefon</small>022 433 871</span></a>
+        <div><svg aria-hidden="true"><use href="#i-clock"/></svg><span><small>Radno vreme</small>Pon–pet 08–19:30 · sub 08–15</span></div>
+      </div>
+    </div>
+    <div class="band" aria-hidden="true">
+      <div class="band-track" id="band">
+        <span>Nega lica<svg><use href="#i-spark"/></svg></span><span>Gel lak<svg><use href="#i-spark"/></svg></span><span>Trepavice<svg><use href="#i-spark"/></svg></span><span>Pedikir<svg><use href="#i-spark"/></svg></span><span>Solarijum<svg><use href="#i-spark"/></svg></span><span>Ruma · Glavna 148/3<svg><use href="#i-spark"/></svg></span>
+        <span>Nega lica<svg><use href="#i-spark"/></svg></span><span>Gel lak<svg><use href="#i-spark"/></svg></span><span>Trepavice<svg><use href="#i-spark"/></svg></span><span>Pedikir<svg><use href="#i-spark"/></svg></span><span>Solarijum<svg><use href="#i-spark"/></svg></span><span>Ruma · Glavna 148/3<svg><use href="#i-spark"/></svg></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- O NAMA -->
+  <section id="o-nama" aria-labelledby="about-title">
+    <div class="wrap sec about">
+      <div>
+        <span class="eyebrow">O nama</span>
+        <h2 class="h2 reveal-head" id="about-title" style="margin-top: 20px;"><span class="mask"><span>Salon u</span></span><span class="mask"><span><em>centru</em> Rume</span></span></h2>
+      </div>
+      <div>
+        <p class="about-lead" id="aboutLead">Mesto za negu i malo mira u samom centru grada, a ipak dovoljno sklonjeno od buke i svakodnevne žurbe.</p>
+        <p class="about-body up">Kozmetički salon Kastanija nalazi se na adresi Glavna 148/3, u pasažu, u Rumi. Radimo od ponedeljka do subote. Za termin i informacije o uslugama pozovite salon.</p>
+        <!-- prostor za dopunu: kratak tekst o salonu, ime kozmetičara, pristup radu -->
+        <div class="stats">
+          <div class="stat up"><b><span class="count" data-to="4.9" data-dec="1">4.9</span></b><span>Google ocena</span></div>
+          <div class="stat up"><b><span class="count" data-to="44">44</span></b><span>Recenzije</span></div>
+          <div class="stat up"><b>6</b><span>Dana u nedelji</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USLUGE — hover lista (port 21st.dev "Services with Animated Hover Modal", GSAP quickTo) -->
+  <section id="usluge" aria-labelledby="svc-title">
+    <div class="wrap sec">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Usluge</span>
+          <h2 class="h2 reveal-head" id="svc-title"><span class="mask"><span>Nega i <em>tretmani</em></span></span></h2>
+        </div>
+        <p class="up">Za cene, trajanje tretmana i slobodne termine pozovite salon. Rado ćemo vas posavetovati.</p>
+      </div>
+      <ul class="svc-list" id="svcList">
+        <li class="svc" data-i="0"><div class="svc-row"><span class="num">01</span><h3>Nega lica</h3><p>Kozmetički tretmani nege lica, prilagođeni tipu kože.</p></div></li>
+        <li class="svc" data-i="1"><div class="svc-row"><span class="num">02</span><h3>Gel lak</h3><p>Postavljanje i korekcija gel laka na nokte.</p></div></li>
+        <li class="svc" data-i="2"><div class="svc-row"><span class="num">03</span><h3>Trepavice</h3><p>Tretmani i nadogradnja trepavica.</p></div></li>
+        <li class="svc" data-i="3"><div class="svc-row"><span class="num">04</span><h3>Pedikir</h3><p>Nega i uređivanje stopala i nožnih nokata.</p></div></li>
+        <li class="svc" data-i="4"><div class="svc-row"><span class="num">05</span><h3>Solarijum</h3><p>Solarijum dostupan u salonu, po terminu.</p></div></li>
+        <li class="svc" data-i="5"><div class="svc-row"><span class="num">06</span><h3>Ostale usluge</h3><p>Za ostale tretmane i informacije pozovite salon.</p></div></li>
+      </ul>
+      <div class="svc-foot up">
+        <a class="btn btn-primary" href="tel:+38122433871"><svg aria-hidden="true"><use href="#i-phone"/></svg>Zakažite: 022 433 871</a>
+        <p>Pon–pet 08:00–19:30 · sub 08:00–15:00</p>
+      </div>
+    </div>
+    <!-- Modal koji prati kursor (samo računar) -->
+    <div class="svc-modal" id="svcModal" aria-hidden="true">
+      <div class="svc-slides" id="svcSlides">
+        <div class="svc-slide"><img src="assets/nega-lica-sm.webp" alt="" loading="lazy" width="600" height="750" /><div><span>01 · Lice</span><b>Nega lica</b></div></div>
+        <div class="svc-slide"><img src="assets/gel-lak-sm.webp" alt="" loading="lazy" width="600" height="750" /><div><span>02 · Nokti</span><b>Gel lak</b></div></div>
+        <div class="svc-slide"><img src="assets/trepavice-sm.webp" alt="" loading="lazy" width="600" height="750" /><div><span>03 · Pogled</span><b>Trepavice</b></div></div>
+        <div class="svc-slide"><img src="assets/pedikir-sm.webp" alt="" loading="lazy" width="600" height="750" /><div><span>04 · Stopala</span><b>Pedikir</b></div></div>
+        <div class="svc-slide" style="background: radial-gradient(120% 90% at 70% 10%, oklch(0.8 0.09 60), oklch(0.55 0.08 45))"><div><span>05 · Ten</span><b>Solarijum</b></div></div>
+        <div class="svc-slide"><img src="assets/enterijer-sm.webp" alt="" loading="lazy" width="600" height="750" /><div><span>06 · Više</span><b>Pitajte nas</b></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIJA: bento mozaik (po uzoru na 21st.dev "Bento Gallery") -->
+  <section id="galerija" aria-labelledby="gal-title">
+    <div class="wrap sec">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Galerija</span>
+          <h2 class="h2 reveal-head" id="gal-title"><span class="mask"><span>Salon i <em>radovi</em></span></span></h2>
+        </div>
+        <p class="up">Najnovije radove iz salona objavljujemo na Instagramu.</p>
+      </div>
+      <div class="bento" id="bento">
+        <figure class="tile g-a"><img src="assets/enterijer.webp" srcset="assets/enterijer-sm.webp 600w, assets/enterijer.webp 1200w" sizes="(max-width: 860px) 100vw, 50vw" alt="Uredan i svetao prostor za tretmane u kozmetičkom salonu" loading="lazy" width="1200" height="1500" /><figcaption>Enterijer salona</figcaption></figure>
+        <figure class="tile g-b"><img src="assets/nega-lica.webp" srcset="assets/nega-lica-sm.webp 600w, assets/nega-lica.webp 1200w" sizes="(max-width: 860px) 50vw, 25vw" alt="Kozmetičarka nanosi masku za lice klijentkinji tokom tretmana nege lica" loading="lazy" width="1200" height="1500" /><figcaption>Nega lica</figcaption></figure>
+        <figure class="tile g-c"><img src="assets/gel-lak.webp" srcset="assets/gel-lak-sm.webp 600w, assets/gel-lak.webp 1200w" sizes="(max-width: 860px) 50vw, 25vw" alt="Nokti sa nežnim mlečno roze gel lakom" loading="lazy" width="1200" height="1500" /><figcaption>Gel lak</figcaption></figure>
+        <figure class="tile g-d"><img src="assets/trepavice.webp" srcset="assets/trepavice-sm.webp 600w, assets/trepavice.webp 1200w" sizes="(max-width: 860px) 50vw, 25vw" alt="Nadogradnja trepavica, krupni plan zatvorenog oka" loading="lazy" width="1200" height="1500" /><figcaption>Trepavice</figcaption></figure>
+        <figure class="tile g-e"><img src="assets/pedikir.webp" srcset="assets/pedikir-sm.webp 600w, assets/pedikir.webp 1200w" sizes="(max-width: 860px) 50vw, 25vw" alt="Uređena stopala sa nude lakom posle pedikira" loading="lazy" width="1200" height="1500" /><figcaption>Pedikir</figcaption></figure>
+        <figure class="tile g-f"><img src="assets/hero-sm.webp" srcset="assets/hero-sm.webp 1200w, assets/hero.webp 2400w" sizes="(max-width: 860px) 100vw, 50vw" alt="Kozmetički krevet i radni prostor u toplom dnevnom svetlu" loading="lazy" width="1200" height="679" /><figcaption>Prostor za negu</figcaption></figure>
+        <div class="tile g-ig"><span>Instagram</span><b>Najnoviji radovi<br />iz salona</b><a href="https://www.instagram.com/castanianatalija/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@castanianatalija<svg aria-hidden="true"><use href="#i-ext"/></svg></a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECENZIJE — marquee (port 21st.dev "Testimonials Marquee") -->
+  <section id="recenzije" aria-labelledby="rev-title">
+    <div class="sec">
+      <div class="wrap rev-head">
+        <div>
+          <span class="eyebrow">Recenzije</span>
+          <h2 class="h2 reveal-head" id="rev-title" style="margin-top: 20px;"><span class="mask"><span>Šta kažu naši</span></span><span class="mask"><span>klijenti</span></span></h2>
+        </div>
+        <div class="score up">
+          <b><span class="count" data-to="4.9" data-dec="1">4.9</span></b>
+          <div class="score-meta">
+            <span class="stars" role="img" aria-label="5 od 5 zvezdica"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <span>44 recenzije na Google Maps</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Kozmeti%C4%8Dki+Salon+Kastanija+Glavna+148+Ruma" target="_blank" rel="noopener">Pogledajte na Google-u<svg width="14" height="14" aria-hidden="true"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="marquee" id="marquee">
+        <div class="marquee-track" id="mqTrack">
+          <figure class="quote" style="margin:0">
+            <span class="stars" role="img" aria-label="5 od 5 zvezdica"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <blockquote>„Definitivno najbolja usluga, profesionalne i jako prijatne žene! Takođe salon je čist i na super lokaciji. Pedikir je toliko precizno i pedantno urađen, oduševljena sam!“</blockquote>
+            <cite><i aria-hidden="true">G</i>Google recenzija</cite>
+          </figure>
+          <figure class="quote" style="margin:0">
+            <span class="stars" role="img" aria-label="5 od 5 zvezdica"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <blockquote>„Kozmetički salon, koncipiran tako da ispunjava više standarde. Profesionalizam, poslovnost, stručnost i urednost na najvišem nivou. Osoblje vrlo ljubazno i predusretljivo. Nalazi se u samom centru Rume, a dovoljno sklonjen od svakodnevnih aktivnosti buke i galame. Sve preporuke.“</blockquote>
+            <cite><i aria-hidden="true">G</i>Google recenzija</cite>
+          </figure>
+          <figure class="quote" style="margin:0">
+            <span class="stars" role="img" aria-label="5 od 5 zvezdica"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <blockquote>„Salon je izuzetno čist. Dočekaju vas uvek nasmejana lica zaposlenih, koje su pored ljubaznosti i veoma stručne u svojoj oblasti. Obavezno zakažite svoj termin kako biste upoznale predivne dame koje vode računa o nama.“</blockquote>
+            <cite><i aria-hidden="true">G</i>Google recenzija</cite>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PITANJA — ghost accordion (port 21st.dev "Ghost Accordion") -->
+  <section id="pitanja" aria-labelledby="faq-title">
+    <div class="wrap sec faq">
+      <div class="faq-head">
+        <span class="eyebrow">Pitanja</span>
+        <h2 class="h2 reveal-head" id="faq-title" style="margin-top: 20px;"><span class="mask"><span>Pre nego što</span></span><span class="mask"><span><em>dođete</em></span></span></h2>
+        <p class="up">Niste pronašli odgovor? Pozovite nas na <a href="tel:+38122433871">022 433 871</a>.</p>
+      </div>
+      <div class="acc" id="acc">
+        <div class="acc-item up">
+          <h3><button class="acc-trigger" type="button" aria-expanded="true" aria-controls="p1" id="b1"><span class="n">01</span><span class="t">Kako da zakažem termin?</span><span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="acc-panel" id="p1" role="region" aria-labelledby="b1" style="height:auto"><div>Termin zakazujete telefonom, na broj <a href="tel:+38122433871">022 433 871</a>, u toku radnog vremena salona.</div></div>
+        </div>
+        <div class="acc-item up">
+          <h3><button class="acc-trigger" type="button" aria-expanded="false" aria-controls="p2" id="b2"><span class="n">02</span><span class="t">Gde se tačno nalazite?</span><span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="acc-panel" id="p2" role="region" aria-labelledby="b2" hidden><div>Na adresi Glavna 148/3, u Rumi. Salon je u pasažu, u samom centru grada. <a href="https://www.google.com/maps/search/?api=1&amp;query=Kozmeti%C4%8Dki+Salon+Kastanija+Glavna+148+Ruma" target="_blank" rel="noopener">Otvorite mapu</a>.</div></div>
+        </div>
+        <div class="acc-item up">
+          <h3><button class="acc-trigger" type="button" aria-expanded="false" aria-controls="p3" id="b3"><span class="n">03</span><span class="t">Kakvo je radno vreme?</span><span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="acc-panel" id="p3" role="region" aria-labelledby="b3" hidden><div>Od ponedeljka do petka 08:00–19:30, subotom 08:00–15:00. Nedeljom ne radimo.</div></div>
+        </div>
+        <div class="acc-item up">
+          <h3><button class="acc-trigger" type="button" aria-expanded="false" aria-controls="p4" id="b4"><span class="n">04</span><span class="t">Koliko koštaju tretmani?</span><span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="acc-panel" id="p4" role="region" aria-labelledby="b4" hidden><div>Za aktuelne cene i trajanje tretmana pozovite salon i dobićete tačnu informaciju za uslugu koja vas zanima.</div></div>
+        </div>
+        <div class="acc-item up">
+          <h3><button class="acc-trigger" type="button" aria-expanded="false" aria-controls="p5" id="b5"><span class="n">05</span><span class="t">Koje usluge nudite?</span><span class="plus" aria-hidden="true"></span></button></h3>
+          <div class="acc-panel" id="p5" role="region" aria-labelledby="b5" hidden><div>Negu lica, gel lak, tretmane i nadogradnju trepavica, pedikir i solarijum. Za ostale tretmane pitajte nas telefonom.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section id="kontakt" aria-labelledby="contact-title">
+    <div class="wrap sec">
+      <span class="eyebrow">Kontakt</span>
+      <h2 class="h2 reveal-head" id="contact-title" style="margin: 20px 0 clamp(40px, 6vw, 72px);"><span class="mask"><span>Posetite nas</span></span><span class="mask"><span>ili <em>pozovite</em></span></span></h2>
+      <div class="contact">
+        <div class="col">
+          <div class="field up">
+            <span class="lbl">Adresa</span>
+            <address class="addr">Glavna 148/3, u pasažu<br />Ruma</address>
+          </div>
+          <div class="field up">
+            <span class="lbl">Telefon</span>
+            <a class="tel" href="tel:+38122433871">022 433 871</a>
+          </div>
+          <div class="field up">
+            <span class="lbl">Radno vreme</span>
+            <div class="hours" id="hours">
+              <div data-d="1"><span>Ponedeljak</span><span>08:00 – 19:30</span></div>
+              <div data-d="2"><span>Utorak</span><span>08:00 – 19:30</span></div>
+              <div data-d="3"><span>Sreda</span><span>08:00 – 19:30</span></div>
+              <div data-d="4"><span>Četvrtak</span><span>08:00 – 19:30</span></div>
+              <div data-d="5"><span>Petak</span><span>08:00 – 19:30</span></div>
+              <div data-d="6"><span>Subota</span><span>08:00 – 15:00</span></div>
+              <div data-d="0"><span>Nedelja</span><span>Ne radimo</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="map up" id="map">
+          <iframe title="Lokacija salona Kastanija na mapi" src="https://maps.google.com/maps?q=Glavna%20148%20Ruma%20Srbija&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="closer" aria-labelledby="closer-title">
+    <div class="wrap">
+      <span class="eyebrow">Kastanija · Ruma</span>
+      <h2 id="closer-title" class="reveal-head"><span class="mask"><span>Vreme je</span></span><span class="mask"><span>za <em>vas</em>.</span></span></h2>
+      <div class="cta-row up">
+        <a class="btn btn-light" href="tel:+38122433871"><svg aria-hidden="true"><use href="#i-phone"/></svg>Pozovite 022 433 871</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Kozmeti%C4%8Dki+Salon+Kastanija+Glavna+148+Ruma" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Pronađite nas</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Kozmetički salon Kastanija · Glavna 148/3, u pasažu · Ruma</span>
+    <div class="social">
+      <a href="https://www.instagram.com/castanianatalija/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>Instagram</a>
+      <a href="https://www.facebook.com/castania.natalija/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-fb"/></svg>Facebook</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script>
+(function () {
+  'use strict';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var hasGsap = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
+  var header = document.querySelector('header.site');
+  var headerH = function () { return header.offsetHeight; };
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  /* ---------- Radno vreme: status "otvoreno" + današnji dan (vreme u Beogradu) ---------- */
+  (function () {
+    var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Belgrade', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+    var get = function (t) { var p = parts.find(function (x) { return x.type === t; }); return p ? p.value : ''; };
+    var day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(get('weekday'));
+    var mins = parseInt(get('hour'), 10) % 24 * 60 + parseInt(get('minute'), 10);
+    var close = day >= 1 && day <= 5 ? 19 * 60 + 30 : day === 6 ? 15 * 60 : 0;
+    var open = close && mins >= 8 * 60 && mins < close;
+    var el = document.getElementById('status');
+    var txt = el.querySelector('span');
+    if (open) { el.classList.add('open'); txt.textContent = 'Sada otvoreno · do ' + (day === 6 ? '15:00' : '19:30'); }
+    else { el.classList.add('closed'); txt.textContent = 'Trenutno zatvoreno · ' + (day === 6 && mins >= 15 * 60 || day === 0 ? 'otvaramo u ponedeljak u 08:00' : 'otvaramo u 08:00'); }
+    var row = document.querySelector('#hours [data-d="' + day + '"]');
+    if (row) row.classList.add('today');
+  })();
+
+  /* ---------- Harmonika (FAQ) ---------- */
+  var triggers = [].slice.call(document.querySelectorAll('.acc-trigger'));
+  function setPanel(btn, open) {
+    var panel = document.getElementById(btn.getAttribute('aria-controls'));
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (hasGsap && !reduce) {
+      if (open) { panel.hidden = false; gsap.fromTo(panel, { height: panel.offsetHeight }, { height: 'auto', duration: .55, ease: 'power3.out' }); }
+      else { gsap.to(panel, { height: 0, duration: .4, ease: 'power3.inOut', onComplete: function () { panel.hidden = true; } }); }
+    } else { panel.hidden = !open; panel.style.height = open ? 'auto' : '0'; }
+  }
+  triggers.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var willOpen = btn.getAttribute('aria-expanded') !== 'true';
+      triggers.forEach(function (b) { if (b !== btn && b.getAttribute('aria-expanded') === 'true') setPanel(b, false); });
+      setPanel(btn, willOpen);
+    });
+  });
+
+  /* ---------- Mobilni meni ---------- */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  var menuOpen = false;
+  function toggleMenu(open) {
+    menuOpen = open;
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? 'Zatvori meni' : 'Otvori meni');
+    menu.setAttribute('aria-hidden', open ? 'false' : 'true');
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+    if (window.__lenis) open ? window.__lenis.stop() : window.__lenis.start();
+    if (hasGsap && !reduce) {
+      gsap.killTweensOf(menu);
+      if (open) {
+        gsap.set(menu, { visibility: 'visible' });
+        gsap.to(menu, { clipPath: 'inset(0 0 0% 0)', duration: .7, ease: 'expo.inOut' });
+        gsap.fromTo('#menu nav a, #menu .menu-foot > *', { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: .6, stagger: .05, delay: .3, ease: 'power3.out' });
+      } else {
+        gsap.to(menu, { clipPath: 'inset(0 0 100% 0)', duration: .55, ease: 'expo.inOut', onComplete: function () { gsap.set(menu, { visibility: 'hidden' }); } });
+      }
+    } else {
+      menu.style.visibility = open ? 'visible' : 'hidden';
+      menu.style.clipPath = open ? 'none' : 'inset(0 0 100% 0)';
+    }
+    if (open) header.classList.add('scrolled');
+  }
+  burger.addEventListener('click', function () { toggleMenu(!menuOpen); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menuOpen) { toggleMenu(false); burger.focus(); } });
+
+  /* ---------- Anchor linkovi (Lenis ili native) ---------- */
+  function goTo(hash) {
+    var target = hash === '#pocetna' ? 0 : document.querySelector(hash);
+    if (target === null) return;
+    if (window.__lenis) window.__lenis.scrollTo(target, { offset: target === 0 ? 0 : -headerH() + 1, duration: 1.4 });
+    else if (target === 0) window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    else window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - headerH() + 1, behavior: reduce ? 'auto' : 'smooth' });
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var hash = a.getAttribute('href');
+    if (hash.length < 2) return;
+    e.preventDefault();
+    if (menuOpen) toggleMenu(false);
+    if (hash === '#sadrzaj') { document.getElementById('sadrzaj').setAttribute('tabindex', '-1'); document.getElementById('sadrzaj').focus(); }
+    goTo(hash);
+    history.replaceState(null, '', hash);
+  });
+
+  /* ---------- Header: pozadina posle skrola, sakrivanje pri skrolu nadole ---------- */
+  var lastY = 0;
+  function onScroll(y) {
+    header.classList.toggle('scrolled', y > 24 || menuOpen);
+    if (!menuOpen) header.classList.toggle('hidden', y > lastY && y > 400);
+    lastY = y;
+  }
+
+  /* ---------- Aktivna stavka u navigaciji ---------- */
+  var navLinks = [].slice.call(document.querySelectorAll('nav.desk a[href^="#"]'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) navLinks.forEach(function (l) { l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id); });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('main section[id]').forEach(function (s) { io.observe(s); });
+  }
+
+  /* ---------- Marquee kontrola (pauza) ---------- */
+  var mqTrack = document.getElementById('mqTrack');
+  // dupliraj kartice za beskonačnu petlju (klonovi skriveni za čitače ekrana)
+  var mqOrig = [].slice.call(mqTrack.children);
+  for (var k = 0; k < 3; k++) mqOrig.forEach(function (n) { var c = n.cloneNode(true); c.setAttribute('aria-hidden', 'true'); mqTrack.appendChild(c); });
+
+  if (!hasGsap || reduce) {
+    window.addEventListener('scroll', function () { onScroll(window.scrollY); }, { passive: true });
+    return; // statičan sajt — sav sadržaj je već vidljiv
+  }
+
+  /* ======================= GSAP + LENIS ======================= */
+  gsap.registerPlugin(ScrollTrigger);
+
+  if (typeof window.Lenis !== 'undefined') {
+    var lenis = new Lenis({ duration: 1.15, easing: function (t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); }, smoothWheel: true });
+    window.__lenis = lenis;
+    lenis.on('scroll', function (e) { ScrollTrigger.update(); onScroll(e.scroll); });
+    gsap.ticker.add(function (time) { lenis.raf(time * 1000); });
+    gsap.ticker.lagSmoothing(0);
+  } else {
+    window.addEventListener('scroll', function () { onScroll(window.scrollY); }, { passive: true });
+  }
+
+  // podeli naslov na slova
+  document.querySelectorAll('.split').forEach(function (el) {
+    var t = el.textContent; el.setAttribute('aria-label', t); el.textContent = '';
+    t.split('').forEach(function (ch) { var s = document.createElement('span'); s.className = 'char'; s.setAttribute('aria-hidden', 'true'); s.textContent = ch; el.appendChild(s); });
+  });
+
+  /* Hero intro */
+  var intro = gsap.timeline({ defaults: { ease: 'expo.out' } });
+  intro.from('.hero .char', { yPercent: 115, rotate: 6, duration: 1.4, stagger: .055 })
+       .from('#heroImg', { scale: 1.18, opacity: 0, duration: 2.2, ease: 'expo.out' }, 0)
+       .from('.hero .h-fade', { y: 28, opacity: 0, duration: 1.1, stagger: .08 }, .45)
+       .from('#seal', { scale: 0, rotate: -120, duration: 1.3, ease: 'back.out(1.6)' }, 1)
+       .from('#floatCard', { y: 40, opacity: 0, duration: 1.1 }, 1.15)
+       .from('.band', { yPercent: 100, opacity: 0, duration: 1.2 }, .9);
+
+  /* Pečat se stalno okreće, brže dok se skroluje */
+  var sealSpin = gsap.to('#seal .ring', { rotate: 360, duration: 22, ease: 'none', repeat: -1, transformOrigin: '50% 50%' });
+
+  /* Hero parallax */
+  function heroST(extra) { return Object.assign({ trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }, extra || {}); }
+  gsap.to('#heroImg', { yPercent: 12, ease: 'none', scrollTrigger: heroST() });
+  gsap.to('#floatCard', { y: -60, ease: 'none', scrollTrigger: heroST() });
+  gsap.to('#seal', { y: 50, ease: 'none', scrollTrigger: heroST({ onUpdate: function (self) {
+    gsap.to(sealSpin, { timeScale: 1 + Math.min(Math.abs(self.getVelocity()) / 250, 6), duration: .2, overwrite: true });
+    gsap.to(sealSpin, { timeScale: 1, duration: 1, delay: .2 });
+  } }) });
+
+  /* Traka usluga — beskonačan tok koji reaguje na brzinu i smer skrola */
+  var band = document.getElementById('band');
+  var bandTween = gsap.to(band, { xPercent: -50, duration: 30, ease: 'none', repeat: -1 });
+  ScrollTrigger.create({
+    trigger: '.band', start: 'top bottom', end: 'max',
+    onUpdate: function (self) {
+      var v = self.getVelocity() / 300;
+      var dir = self.direction;
+      gsap.to(bandTween, { timeScale: dir * Math.max(1, Math.min(Math.abs(v), 6)), duration: .25, overwrite: true });
+      gsap.to(bandTween, { timeScale: dir, duration: 1.2, delay: .25, overwrite: false });
+    }
+  });
+
+  /* Naslovi sekcija — maskirano otkrivanje */
+  document.querySelectorAll('.reveal-head').forEach(function (h) {
+    gsap.from(h.querySelectorAll('.mask > span'), { yPercent: 110, duration: 1.2, stagger: .1, ease: 'expo.out', scrollTrigger: { trigger: h, start: 'top 85%' } });
+  });
+
+  /* Generičko podizanje elemenata */
+  ScrollTrigger.batch('.up', {
+    start: 'top 88%',
+    onEnter: function (els) { gsap.fromTo(els, { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 1, stagger: .08, ease: 'power3.out', overwrite: true }); }
+  });
+  gsap.set('.up', { opacity: 0 });
+
+  /* O nama — tekst se "ispisuje" reč po reč dok skrolujete */
+  var lead = document.getElementById('aboutLead');
+  lead.innerHTML = lead.textContent.split(' ').map(function (w) { return '<span class="w">' + w + '</span>'; }).join(' ');
+  gsap.to('#aboutLead .w', { opacity: 1, stagger: .1, ease: 'none', scrollTrigger: { trigger: lead, start: 'top 80%', end: 'bottom 45%', scrub: true } });
+
+  /* Brojači */
+  document.querySelectorAll('.count').forEach(function (el) {
+    var to = parseFloat(el.dataset.to), dec = parseInt(el.dataset.dec || '0', 10), o = { v: 0 };
+    gsap.to(o, { v: to, duration: 1.8, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 90%' },
+      onUpdate: function () { el.textContent = o.v.toFixed(dec); } });
+  });
+
+  /* Usluge — redovi ulaze stagger-om */
+  gsap.from('.svc', { y: 50, opacity: 0, duration: 1, stagger: .08, ease: 'power3.out', scrollTrigger: { trigger: '#svcList', start: 'top 85%' } });
+
+  /* Usluge — modal koji prati kursor (gsap.quickTo, kao u 21st.dev komponenti) */
+  if (finePointer) {
+    var modal = document.getElementById('svcModal'), slides = document.getElementById('svcSlides');
+    var mx = gsap.quickTo(modal, 'x', { duration: .8, ease: 'power3' }), my = gsap.quickTo(modal, 'y', { duration: .8, ease: 'power3' });
+    gsap.set(modal, { xPercent: -50, yPercent: -50, scale: 0 });
+    window.addEventListener('mousemove', function (e) { mx(e.clientX); my(e.clientY); }, { passive: true });
+    var list = document.getElementById('svcList');
+    list.querySelectorAll('.svc').forEach(function (row) {
+      row.addEventListener('mouseenter', function () {
+        slides.style.top = (parseInt(row.dataset.i, 10) * -100) + '%';
+        gsap.to(modal, { scale: 1, duration: .45, ease: 'power3.out', overwrite: 'auto' });
+      });
+    });
+    list.addEventListener('mouseleave', function () { gsap.to(modal, { scale: 0, duration: .4, ease: 'power3.in', overwrite: 'auto' }); });
+  }
+
+  /* Galerija — pločice se otkrivaju clip-path maskom */
+  gsap.from('#bento .tile', {
+    clipPath: 'inset(100% 0% 0% 0% round 14px)', duration: 1.3, ease: 'expo.out',
+    stagger: { each: .08, grid: 'auto', from: 'start' },
+    scrollTrigger: { trigger: '#bento', start: 'top 80%' }
+  });
+  gsap.utils.toArray('#bento .tile img').forEach(function (img) {
+    gsap.fromTo(img, { scale: 1.18 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: img.parentNode, start: 'top bottom', end: 'bottom 60%', scrub: true } });
+  });
+
+  /* Recenzije: beskonačan marquee, pauza na hover/fokus */
+  var mqTween = gsap.to(mqTrack, { xPercent: -50, duration: 70, ease: 'none', repeat: -1 });
+  function mqSet(paused) { gsap.to(mqTween, { timeScale: paused ? 0 : 1, duration: .5, overwrite: true }); }
+  var mq = document.getElementById('marquee');
+  mq.addEventListener('mouseenter', function () { mqSet(true); });
+  mq.addEventListener('mouseleave', function () { mqSet(false); });
+  mq.addEventListener('focusin', function () { mqSet(true); });
+  mq.addEventListener('focusout', function () { mqSet(false); });
+
+  /* Mapa — blagi zoom-out pri ulasku */
+  gsap.fromTo('#map iframe', { scale: 1.15 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: '#map', start: 'top bottom', end: 'center center', scrub: true } });
+
+  /* Završni CTA — naslov se širi */
+  gsap.from('.closer h2', { letterSpacing: '.12em', ease: 'none', scrollTrigger: { trigger: '.closer', start: 'top bottom', end: 'center center', scrub: true } });
+
+  window.addEventListener('load', function () { ScrollTrigger.refresh(); });
+  if (location.hash && location.hash.length > 1) setTimeout(function () { goTo(location.hash); }, 300);
+})();
+</script>
+</body>
+</html>
